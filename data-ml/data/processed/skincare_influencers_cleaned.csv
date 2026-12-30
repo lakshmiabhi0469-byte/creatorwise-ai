@@ -1,0 +1,44 @@
+influencer_id,name,username,category,country_code,location,followers,engagement_rate,influencer_type,specialization,profile_url,source,review_required
+SK001,Nipun Kapur Sohal,nipunkapur,Skincare,Unknown,DXB / LAX,1600000,0.56,Mega,Skincare education,https://instagram.com/nipunkapur,Feedspot,False
+SK002,Dr. Priyanka Reddy,drpriyankareddy,Skincare,IN,Bengaluru,1400000,0.5,Mega,Skin hair wellness aesthetics,https://instagram.com/drpriyankareddy,Feedspot,False
+SK003,Dr. Bhagyashree,helloshreee,Skincare,IN,Nagpur,1400000,1.13,Mega,Wellness,https://instagram.com/helloshreee,Feedspot,False
+SK004,Ria Amin,theriaamin,Beauty,IN,Thane,1300000,2.22,Mega,Makeup hair skin,https://instagram.com/theriaamin,Feedspot,False
+SK005,Tanya Singh,itistanyasingh,Beauty,IN,Delhi,1200000,1.38,Mega,Cosmetology,https://instagram.com/itistanyasingh,Feedspot,False
+SK006,Dr. Jushya Bhatia Sarin,dr.jushya_sarinskin,Skincare,IN,Delhi,946300,0.13,Macro,Dermatology,https://instagram.com/dr.jushya_sarinskin,Feedspot,False
+SK007,Debashree Biswas,debashreebiswas,Beauty,IN,Mumbai,944000,1.86,Macro,Beauty lifestyle,https://instagram.com/debashreebiswas,Feedspot,False
+SK008,Dr. Ankur Sarin,drankursarin_sarinskin,Skincare,IN,New Delhi,886200,0.25,Macro,Skin and hair,https://instagram.com/drankursarin_sarinskin,Feedspot,False
+SK009,Tarini Peshawaria,tarinipeshawaria,Skincare,IN,India,770400,2.39,Macro,Skincare,https://instagram.com/tarinipeshawaria,Feedspot,False
+SK010,Mann Vaishnav,mr_mannvaishnav,Skincare,IN,Ahmedabad,767100,1.26,Macro,Skincare haircare fashion,https://instagram.com/mr_mannvaishnav,Feedspot,False
+SK011,Dr. Aanchal Panth,dr.aanchal.md,Skincare,IN,Surat,731600,0.87,Macro,Skin education,https://instagram.com/dr.aanchal.md,Feedspot,False
+SK012,Mohd Maaz Khan,maverickmaaz,Skincare,IN,Delhi,681700,0.27,Macro,Skincare makeup grooming,https://instagram.com/maverickmaaz,Feedspot,False
+SK013,Tarun Molri,tarunmolri,Skincare,IN,Delhi Mumbai,635600,0.47,Macro,Mens skincare,https://instagram.com/tarunmolri,Feedspot,False
+SK014,Sungjemlila Longkumer,sungjemish,Skincare,IN,Nagaland,518200,1.48,Macro,Cosmetology skincare,https://instagram.com/sungjemish,Feedspot,False
+SK015,Srishti Bhatia,srishtisbhatia,Beauty,IN,Delhi,467800,0.66,Macro,Beauty skincare,https://instagram.com/srishtisbhatia,Feedspot,False
+SK016,Dr. Rashmi Shetty,drrashmishettyra,Skincare,IN,Mumbai,455000,0.09,Macro,Dermatology,https://instagram.com/drrashmishettyra,Feedspot,False
+SK017,Dr. Manasi Shirolikar,dr.manasi.skin,Skincare,IN,Mumbai,437800,0.17,Macro,Skin hair nail care,https://instagram.com/dr.manasi.skin,Feedspot,False
+SK018,Shreya Jain,shreyajain26,Beauty,IN,Delhi,422800,0.44,Macro,Beauty makeup skincare,https://instagram.com/shreyajain26,Feedspot,False
+SK019,Anjani Bhoj,ninisvanitybox,Skincare,IN,Mumbai,417300,2.06,Macro,Skincare makeup,https://instagram.com/ninisvanitybox,Feedspot,False
+SK020,Chetali Chadha,chetalichadha,Skincare,Unknown,Unknown,385400,0.26,Macro,Sunscreen science skincare formulations,https://instagram.com/chetalichadha,Feedspot,False
+SK021,Ankita Chaturvedi,corallistablog,Beauty,IN,Mumbai,365100,0.19,Macro,Makeup skincare reviews,https://instagram.com/corallistablog,Feedspot,False
+SK022,Dr. Jaishree Sharad,drjaishreesharad,Skincare,IN,Mumbai,246800,0.08,Macro,Cosmetic dermatology,https://instagram.com/drjaishreesharad,Feedspot,False
+SK023,Dr. Geetika Mittal Gupta,drgeetika,Skincare,IN,Delhi,236400,0.03,Macro,Aesthetic medicine,https://instagram.com/drgeetika,Feedspot,False
+SK024,Aishwarya Kandpal,indianskinblog,Skincare,IN,India,209400,0.66,Macro,Skincare wellness,https://instagram.com/indianskinblog,Feedspot,False
+SK025,Mayank Gandhi,mayankgandhi25,Skincare,IN,Delhi,193900,0.01,Macro,Skincare lifestyle,https://instagram.com/mayankgandhi25,Feedspot,False
+SK026,Madhura Mayekar,madhuramayekar_,Skincare,IN,Mumbai,158000,0.83,Macro,Skin hair makeup,https://instagram.com/madhuramayekar_,Feedspot,False
+SK027,Shalini Padavala,shalinipadavala,Beauty,IN,Unknown,145800,0.58,Macro,Beauty fitness,https://instagram.com/shalinipadavala,Feedspot,False
+SK028,Shweta,shwetavijaynair,Beauty,Unknown,Mumbai Dubai,137100,1.08,Macro,Beauty reviews,https://instagram.com/shwetavijaynair,Feedspot,False
+SK029,Juhi Chabriya,_juhichabriya_,Skincare,IN,India,98600,0.41,Micro,Makeup skincare fashion,https://instagram.com/_juhichabriya_,Feedspot,False
+SK030,Dr. Sthitapragnya Behera,dr.sthitapragnya,Skincare,IN,Odisha,80700,3.54,Micro,Facial aesthetics,https://instagram.com/dr.sthitapragnya,Feedspot,False
+SK031,Apeksha Shelke,iamapekshaofficial,Skincare,IN,Mumbai Goa,77500,2.49,Micro,Skincare lifestyle makeup,https://instagram.com/iamapekshaofficial,Feedspot,False
+SK032,Dr. Madhuri Agarwal,dr_madhuriagarwal,Skincare,IN,Mumbai,70500,0.14,Macro,Dermatology,https://instagram.com/dr_madhuriagarwal,Feedspot,False
+SK033,Supriya and Anushka,a_good_skin,Skincare,IN,Chennai Bangalore,63900,1.49,Micro,Skincare makeup,https://instagram.com/a_good_skin,Feedspot,False
+SK034,Preiti Bhamra,preitibhamra,Beauty,IN,Mumbai,48700,0.56,Micro,Self care beauty,https://instagram.com/preitibhamra,Feedspot,False
+SK035,Sachin Parmar,sachinnn_011,Skincare,IN,India,44300,0.34,Micro,Mens grooming skincare,https://instagram.com/sachinnn_011,Feedspot,False
+SK036,Shivani Verma,shivaniiivermaaa,Skincare,IN,Pune,41700,1.03,Micro,Skincare haircare makeup,https://instagram.com/shivaniiivermaaa,Feedspot,False
+SK037,Dr. Rehan Gulam,skinbyrehan,Skincare,IN,Hyderabad,12600,34.5,Micro,Acne and sun care,https://instagram.com/skinbyrehan,Feedspot,True
+SK038,Anushka Tawade,anushka_tawade,Beauty,IN,Mumbai,10100,1.08,Micro,Beauty lifestyle,https://instagram.com/anushka_tawade,Feedspot,False
+SK039,Radhika Monga,jhumkagalradhika,Skincare,IN,New Delhi,10000,0.36,Nano,Beauty skincare fashion,https://instagram.com/jhumkagalradhika,Feedspot,False
+SK040,Lily,lily_love_skincare,Skincare,IN,Siliguri,2900,0.54,Nano,UGC skincare makeup,https://instagram.com/lily_love_skincare,Feedspot,False
+SK041,Aditi,__aditishrivastava,Beauty,IN,Gurugram,2900,4.39,Nano,Lifestyle beauty,https://instagram.com/__aditishrivastava,Feedspot,False
+SK042,Aparna,sanskari.sundari,Beauty,IN,Kochi,2700,28.47,Nano,Self care,https://instagram.com/sanskari.sundari,Feedspot,True
+SK043,Niki J,themodavoyage,Skincare,IN,Mumbai,32400,0.14,Micro,Skincare lifestyle,https://instagram.com/themodavoyage,Feedspot,False
